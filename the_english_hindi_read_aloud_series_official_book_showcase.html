@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The English–Hindi Read-Aloud Series | Guddi Mehta</title>
+  <meta name="description" content="Speak Confident English in 5 Minutes a Day — Pure English + Devanagari Hindi, No Grammar Rules Required. By Guddi Mehta." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Inter & Noto Sans Devanagari for crisp Hindi rendering -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans Devanagari', 'sans-serif'],
+            hindi: ['Noto Sans Devanagari', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#090E1A',
+              900: '#0F172A',
+              800: '#1E293B',
+              700: '#334155',
+            },
+            amber: {
+              500: '#F59E0B',
+              600: '#D97706',
+              700: '#B45309',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-amber-200 selection:text-navy-900">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur-md border-b border-slate-800 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <span class="w-9 h-9 rounded-xl bg-amber-500 text-navy-900 font-extrabold flex items-center justify-center text-sm shadow-md group-hover:bg-amber-400 transition">
+          अ/A
+        </span>
+        <div>
+          <span class="font-bold text-sm sm:text-base tracking-tight block leading-tight">The English–Hindi Read-Aloud Series</span>
+          <span class="text-[11px] text-amber-400 font-medium block">By Guddi Mehta</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#master-edition" class="hover:text-amber-400 transition">7-in-1 Master Edition</a>
+        <a href="#sample-reader" class="hover:text-amber-400 transition">5-Min Sample Reader</a>
+        <a href="#volumes" class="hover:text-amber-400 transition">All 7 Volumes</a>
+        <a href="#author" class="hover:text-amber-400 transition">About Author</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="#master-edition" class="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-900 font-bold text-xs sm:text-sm transition shadow-sm">
+          Get 700 Sentences
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative overflow-hidden bg-navy-900 text-white pt-12 pb-16 sm:pt-16 sm:pb-24">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(245,158,11,0.14),_transparent_55%)] pointer-events-none"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="max-w-3xl mx-auto text-center">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800 border border-amber-500/30 text-amber-400 text-xs sm:text-sm font-semibold mb-6">
+          <span>100% Pure English + Devanagari Hindi</span>
+          <span class="text-slate-500">•</span>
+          <span>Zero Hinglish</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-5">
+          Speak Confident English in <span class="text-amber-400">5 Minutes a Day</span>
+        </h1>
+
+        <p class="text-base sm:text-xl text-slate-300 leading-relaxed mb-8">
+          <strong class="text-white font-semibold">No Grammar Rules Required.</strong> Master practical everyday conversations for home, career, business, and travel using simple two-line read-aloud sentences designed for Hindi-speaking learners.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+          <a href="#master-edition" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-900 font-bold text-base shadow-lg shadow-amber-500/20 transition">
+            Explore 7-in-1 Master Edition (₹199 / $4.99)
+          </a>
+          <a href="#sample-reader" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-700 border border-slate-700 text-white font-semibold text-base transition">
+            Try Interactive Read-Aloud Sample
+          </a>
+        </div>
+
+        <!-- 3-Step Method Pills -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-12 text-left">
+          <div class="p-4 rounded-2xl bg-navy-800/80 border border-slate-700/80">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Step 1</span>
+            <p class="text-sm font-semibold text-white mt-1">Read English Aloud 3× Times</p>
+            <p class="text-xs text-slate-400 mt-1">Train your tongue and ear for natural rhythm and clarity.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-navy-800/80 border border-slate-700/80">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Step 2</span>
+            <p class="text-sm font-semibold text-white mt-1">Read Pure Hindi 1× Time</p>
+            <p class="text-xs text-slate-400 mt-1">Lock in the exact meaning immediately with clean Devanagari.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-navy-800/80 border border-slate-700/80">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Step 3</span>
+            <p class="text-sm font-semibold text-white mt-1">Speak English 2× Without Looking</p>
+            <p class="text-xs text-slate-400 mt-1">Practice 10 sentences daily to master all 700 naturally.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Flagship Card: 7-in-1 Master Edition -->
+  <section id="master-edition" class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto -mt-8 relative z-20">
+    <div class="bg-white rounded-3xl shadow-xl border border-slate-200/90 overflow-hidden">
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+        
+        <!-- Visual Book Cover Preview -->
+        <div class="lg:col-span-5 bg-navy-900 p-8 sm:p-10 flex items-center justify-center">
+          <div class="w-64 sm:w-72 aspect-[10/16] rounded-2xl bg-gradient-to-b from-navy-900 via-[#111C33] to-navy-950 border-2 border-amber-500/40 shadow-2xl p-6 flex flex-col justify-between text-center relative overflow-hidden">
+            <div class="px-2.5 py-1 rounded-full bg-navy-800/90 border border-amber-500/30 text-amber-400 text-[10px] font-bold tracking-wider uppercase">
+              Complete 7-in-1 Edition • All 700 Sentences
+            </div>
+
+            <div class="my-auto">
+              <div class="text-3xl sm:text-4xl font-extrabold text-amber-400 tracking-tight leading-none">700 DAILY</div>
+              <div class="text-xl sm:text-2xl font-extrabold text-white tracking-tight leading-tight mt-1">SPOKEN ENGLISH SENTENCES</div>
+              <p class="text-xs text-slate-300 mt-3 leading-relaxed">
+                Complete English–Hindi Read-Aloud Guide for Home, Career, Business, Travel & Confidence
+              </p>
+            </div>
+
+            <div>
+              <div class="bg-white text-navy-900 font-extrabold text-[11px] py-1.5 px-3 rounded-lg tracking-wide">
+                100% PURE ENGLISH + HINDI
+              </div>
+              <div class="text-white font-bold text-xs mt-1.5">No Grammar Rules Required!</div>
+              <div class="text-slate-400 text-[11px] mt-3 pt-2 border-t border-slate-800">by Guddi Mehta</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Master Edition Details & Store Links -->
+        <div class="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wide">
+                Best Value • All 7 Volumes Bundled
+              </span>
+              <div class="text-right">
+                <span class="text-2xl sm:text-3xl font-extrabold text-navy-900">₹199</span>
+                <span class="text-sm font-semibold text-slate-500 ml-1">/ $4.99 USD</span>
+              </div>
+            </div>
+
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 leading-tight">
+              700 Daily Spoken English Sentences (Complete 7-in-1 Edition)
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
+              Get every single sentence from Volumes 1 through 7 in one comprehensive, mobile-friendly digital edition. Save over 60% compared to buying individual volumes separately.
+            </p>
+
+            <!-- What's Inside Checklist -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-5 text-xs sm:text-sm text-slate-700">
+              <div class="flex items-center gap-2">
+                <span class="w-5 h-5 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center font-bold text-xs">✓</span>
+                <span>Vol 1: Confidence & Affirmations (1–100)</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-5 h-5 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center font-bold text-xs">✓</span>
+                <span>Vol 2: Daily Spoken English (101–200)</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-5 h-5 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center font-bold text-xs">✓</span>
+                <span>Vol 3: Home, Kitchen & Family (201–300)</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-5 h-5 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center font-bold text-xs">✓</span>
+                <span>Vol 4: Workplace & Interviews (301–400)</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-5 h-5 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center font-bold text-xs">✓</span>
+                <span>Vol 5: Business & Customer Sales (401–500)</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-5 h-5 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center font-bold text-xs">✓</span>
+                <span>Vol 6 & 7: Travel & Storytelling (501–700)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Store Buttons for Master Edition -->
+          <div class="mt-8 pt-6 border-t border-slate-100">
+            <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Available Worldwide Across Major Stores</p>
+            <div id="master-store-buttons" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+              <!-- Populated dynamically via JS config -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 5-Minute Read-Aloud Sample Reader -->
+  <section id="sample-reader" class="py-12 sm:py-16 bg-white border-y border-slate-200/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Interactive Preview</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Try the 5-Minute Read-Aloud Method</h2>
+        <p class="text-sm sm:text-base text-slate-600 mt-2">
+          Select any volume below to preview authentic English + Devanagari Hindi sentences from the series. Toggle <strong>Practice Mode</strong> to hide the Hindi meaning and test yourself!
+        </p>
+      </div>
+
+      <!-- Volume Selector Tabs -->
+      <div id="sample-tabs" class="flex flex-wrap justify-center gap-2 mb-6">
+        <!-- Buttons injected via JS -->
+      </div>
+
+      <!-- Sample Reader Card -->
+      <div class="bg-slate-50 rounded-3xl border border-slate-200 p-5 sm:p-8 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-5 border-b border-slate-200">
+          <div>
+            <span id="sample-vol-badge" class="text-xs font-bold text-amber-700 bg-amber-100 px-2.5 py-1 rounded-lg">Volume 1</span>
+            <h3 id="sample-vol-title" class="text-lg sm:text-xl font-bold text-navy-900 mt-1.5">100 Daily Confidence & Affirmations</h3>
+          </div>
+          <button id="toggle-hindi-btn" type="button" class="px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 self-start sm:self-auto">
+            <span id="toggle-hindi-icon">👁️</span>
+            <span id="toggle-hindi-label">Hide Hindi (Self-Test Mode)</span>
+          </button>
+        </div>
+
+        <div id="sample-sentences-list" class="space-y-4">
+          <!-- Sample sentences injected via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Individual Volumes Grid (Volumes 1–7) -->
+  <section id="volumes" class="py-14 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Focused Topic Guides</span>
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-1">Explore All 7 Individual Volumes</h2>
+      <p class="text-sm sm:text-base text-slate-600 mt-2">
+        Each volume contains 100 targeted read-aloud sentences for a specific part of life—priced at <strong class="text-navy-900">₹79 INR / $2.99 USD</strong> each.
+      </p>
+    </div>
+
+    <div id="volumes-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Volume cards injected via JS -->
+    </div>
+  </section>
+
+  <!-- About the Author Section -->
+  <section id="author" class="py-14 sm:py-20 bg-navy-900 text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-navy-800/80 border border-slate-700/80 rounded-3xl p-6 sm:p-10 flex flex-col sm:flex-row items-center sm:items-start gap-6 sm:gap-8">
+        <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 text-navy-900 font-extrabold text-2xl sm:text-3xl flex items-center justify-center shrink-0 shadow-lg">
+          GM
+        </div>
+        <div class="text-center sm:text-left">
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-400">About the Author</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Guddi Mehta</h2>
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed mt-3">
+            Guddi Mehta is an author and digital creator focused on practical, everyday learning resources for Hindi-speaking readers. She created <em>The English–Hindi Read-Aloud Series</em> to help homemakers, students, job seekers, and small-business owners speak natural English with confidence—using simple two-line English and pure Devanagari Hindi sentences without memorizing complicated grammar rules.
+          </p>
+          <div class="mt-5 flex flex-wrap items-center justify-center sm:justify-start gap-3">
+            <a href="mailto:gmehta35725@gmail.com" class="px-4 py-2 rounded-xl bg-navy-900 hover:bg-slate-950 border border-slate-700 text-xs sm:text-sm font-medium text-amber-400 transition">
+              Contact: gmehta35725@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer with Store Link Config Helper Trigger -->
+  <footer class="bg-navy-950 text-slate-400 py-10 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div>
+        <p class="text-white font-semibold">The English–Hindi Read-Aloud Series</p>
+        <p class="mt-0.5">© 2026 Guddi Mehta. All Rights Reserved.</p>
+      </div>
+
+      <button id="open-config-btn" type="button" class="px-4 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-700 border border-slate-700 text-amber-400 font-semibold text-xs transition flex items-center gap-2">
+        <span>⚙️</span>
+        <span>Author Tool: Edit Live Store Links & Export HTML</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Toast Notification (Replaces alert()) -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-navy-900 text-white border border-amber-500/40 px-4 py-3 rounded-2xl shadow-2xl text-sm flex items-center gap-3">
+    <span class="text-amber-400 font-bold">✓</span>
+    <span id="toast-message">Action completed.</span>
+  </div>
+
+  <!-- Author Link Configuration Modal / Drawer -->
+  <div id="config-modal" class="fixed inset-0 z-50 hidden bg-navy-950/80 backdrop-blur-sm overflow-y-auto p-4 sm:p-6">
+    <div class="max-w-3xl mx-auto bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden my-4">
+      <div class="bg-navy-900 text-white px-6 py-5 flex items-center justify-between">
+        <div>
+          <h3 class="text-lg font-bold">Author Store Link Manager</h3>
+          <p class="text-xs text-slate-300 mt-0.5">Paste your live Amazon, Google Play, Pothi, Apple, B&N, or Kobo URLs below, then export your updated HTML file for GitHub Pages.</p>
+        </div>
+        <button id="close-config-btn" type="button" class="w-9 h-9 rounded-xl bg-navy-800 hover:bg-navy-700 text-white flex items-center justify-center font-bold">
+          ✕
+        </button>
+      </div>
+
+      <div class="p-6 space-y-6 max-h-[70vh] overflow-y-auto" id="config-form-container">
+        <!-- Form fields injected dynamically via JS -->
+      </div>
+
+      <div class="bg-slate-50 px-6 py-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <button id="reset-links-btn" type="button" class="w-full sm:w-auto px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 text-xs font-semibold transition">
+          Reset Defaults
+        </button>
+        <div class="flex flex-col sm:flex-row items-center gap-2.5 w-full sm:w-auto">
+          <button id="save-preview-btn" type="button" class="w-full sm:w-auto px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-semibold transition">
+            Save & Preview Page
+          </button>
+          <button id="download-html-btn" type="button" class="w-full sm:w-auto px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-900 text-xs font-bold transition shadow-sm">
+            Download Updated index.html
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Data & Interactive Logic -->
+  <script id="series-data-script">
+    // Default store link configuration — edit these directly or via the Author Tool modal
+    const DEFAULT_STORE_CONFIG = {
+      master: {
+        title: "700 Daily Spoken English Sentences (Complete 7-in-1 Edition)",
+        links: {
+          amazon: "https://www.amazon.in/s?k=Guddi+Mehta+700+Daily+Spoken+English+Sentences",
+          googlePlay: "https://play.google.com/store/search?q=Guddi+Mehta+700+Daily+Spoken+English+Sentences&c=books",
+          pothi: "https://store.pothi.com/search/?q=Guddi+Mehta",
+          appleBooks: "",
+          barnesNoble: "",
+          kobo: ""
+        }
+      },
+      volumes: [
+        {
+          id: 1,
+          shortTitle: "Confidence & Affirmations",
+          title: "100 Daily Confidence & Affirmations (English–Hindi)",
+          range: "Sentences 1 – 100",
+          description: "Positive daily mindset statements to overcome hesitation and build fearless spoken English confidence.",
+          links: {
+            amazon: "https://www.amazon.in/s?k=100+Daily+Confidence+Affirmations+Guddi+Mehta",
+            googlePlay: "https://play.google.com/store/search?q=100+Daily+Confidence+Affirmations+Guddi+Mehta&c=books",
+            pothi: "https://store.pothi.com/search/?q=Guddi+Mehta"
+          },
+          samples: [
+            { num: 1, en: "Today is a fresh start, and I am ready to give my best.", hi: "आज एक नई शुरुआत है, और मैं अपना सर्वश्रेष्ठ देने के लिए तैयार हूँ।" },
+            { num: 3, en: "I speak English calmly, clearly, and without fear of making mistakes.", hi: "मैं शांति से, स्पष्ट रूप से और गलतियाँ करने के डर के बिना अंग्रेजी बोलता हूँ।" },
+            { num: 11, en: "I do not need to be perfect to communicate effectively.", hi: "प्रभावी ढंग से संवाद करने के लिए मुझे परिपूर्ण होने की आवश्यकता नहीं है।" }
+          ]
+        },
+        {
+          id: 2,
+          shortTitle: "Daily Spoken English",
+          title: "100 Daily Spoken English Sentences (English–Hindi)",
+          range: "Sentences 101 – 200",
+          description: "Essential everyday spoken English sentences for greetings, phone calls, polite requests, and daily chats.",
+          links: {
+            amazon: "https://www.amazon.in/s?k=100+Daily+Spoken+English+Sentences+Guddi+Mehta",
+            googlePlay: "https://play.google.com/store/search?q=100+Daily+Spoken+English+Sentences+Guddi+Mehta&c=books",
+            pothi: "https://store.pothi.com/search/?q=Guddi+Mehta"
+          },
+          samples: [
+            { num: 103, en: "It is so nice to see you after such a long time.", hi: "इतने लंबे समय बाद आपको देखकर बहुत अच्छा लगा।" },
+            { num: 127, en: "Would you mind repeating that a little more slowly?", hi: "क्या आप कृपया उसे थोड़ा और धीरे दोहराएंगे?" },
+            { num: 155, en: "Your voice is breaking up a little; could you please repeat that?", hi: "आपकी आवाज़ थोड़ी कट रही है; क्या आप कृपया उसे दोहरा सकते हैं?" }
+          ]
+        },
+        {
+          id: 3,
+          shortTitle: "Home, Kitchen & Family",
+          title: "100 Home, Kitchen & Family Conversations (English–Hindi)",
+          range: "Sentences 201 – 300",
+          description: "Practical household English–Hindi sentences for homemakers, parents, daily chores, guests, and family routines.",
+          links: {
+            amazon: "https://www.amazon.in/s?k=100+Home+Kitchen+Family+Conversations+Guddi+Mehta",
+            googlePlay: "https://play.google.com/store/search?q=100+Home+Kitchen+Family+Conversations+Guddi+Mehta&c=books",
+            pothi: "https://store.pothi.com/search/?q=Guddi+Mehta"
+          },
+          samples: [
+            { num: 206, en: "Would you like ginger tea or plain milk tea today?", hi: "क्या आप आज अदरक वाली चाय लेना चाहेंगे या सादी दूध वाली चाय?" },
+            { num: 230, en: "I am kneading the dough to make soft chapatis.", hi: "मैं नरम रोटियाँ बनाने के लिए आटा गूँथ रही हूँ।" },
+            { num: 276, en: "Please come in! We are so happy you could visit us today.", hi: "कृपया अंदर आइए! हमें बहुत खुशी है कि आप आज हमसे मिलने आ सके।" }
+          ]
+        },
+        {
+          id: 4,
+          shortTitle: "Workplace & Job Interviews",
+          title: "100 Workplace, Career & Job Interview Sentences (English–Hindi)",
+          range: "Sentences 301 – 400",
+          description: "Professional English–Hindi sentences for job interviews, office meetings, manager updates, and career growth.",
+          links: {
+            amazon: "https://www.amazon.in/s?k=100+Workplace+Career+Job+Interview+Sentences+Guddi+Mehta",
+            googlePlay: "https://play.google.com/store/search?q=100+Workplace+Career+Job+Interview+Sentences+Guddi+Mehta&c=books",
+            pothi: "https://store.pothi.com/search/?q=Guddi+Mehta"
+          },
+          samples: [
+            { num: 303, en: "Let me briefly introduce myself and my professional background.", hi: "मुझे संक्षेप में अपना और अपनी व्यावसायिक पृष्ठभूमि का परिचय देने दें।" },
+            { num: 329, en: "Could you please review this draft and let me know your feedback?", hi: "क्या आप कृपया इस ड्राफ्ट की समीक्षा कर सकते हैं और मुझे अपनी प्रतिक्रिया बता सकते हैं?" },
+            { num: 354, en: "I am sharing my screen now; please let me know if you can see it.", hi: "मैं अब अपनी स्क्रीन साझा कर रहा हूँ; कृपया बताएं कि क्या आप इसे देख पा रहे हैं।" }
+          ]
+        },
+        {
+          id: 5,
+          shortTitle: "Business & Customer Sales",
+          title: "100 Business, Sales & Customer Conversation Sentences (English–Hindi)",
+          range: "Sentences 401 – 500",
+          description: "Clear, polite English–Hindi phrases for shopkeepers, freelancers, service providers, and small-business owners.",
+          links: {
+            amazon: "",
+            googlePlay: "https://play.google.com/store/search?q=100+Business+Sales+Customer+Conversation+Guddi+Mehta&c=books",
+            pothi: "https://store.pothi.com/search/?q=Guddi+Mehta"
+          },
+          samples: [
+            { num: 401, en: "Welcome to our store! How may I assist you today?", hi: "हमारे स्टोर में आपका स्वागत है! आज मैं आपकी क्या सहायता कर सकता हूँ?" },
+            { num: 434, en: "Here is our QR code if you would like to pay via UPI.", hi: "यदि आप यूपीआई के माध्यम से भुगतान करना चाहते हैं तो यहाँ हमारा क्यूआर कोड है।" },
+            { num: 451, en: "I completely understand your concern, and I am here to help.", hi: "मैं आपकी चिंता को पूरी तरह समझता हूँ, और मैं मदद करने के लिए यहाँ हूँ।" }
+          ]
+        },
+        {
+          id: 6,
+          shortTitle: "Travel, Hotels & Public Places",
+          title: "100 Travel, Hotels & Public Places Sentences (English–Hindi)",
+          range: "Sentences 501 – 600",
+          description: "Essential English–Hindi sentences for trains, airports, hotels, hospitals, banks, and navigating new cities.",
+          links: {
+            amazon: "",
+            googlePlay: "https://play.google.com/store/search?q=100+Travel+Hotels+Public+Places+Guddi+Mehta&c=books",
+            pothi: "https://store.pothi.com/search/?q=Guddi+Mehta"
+          },
+          samples: [
+            { num: 501, en: "Excuse me, which platform does the Delhi train depart from?", hi: "माफ़ कीजिए, दिल्ली की ट्रेन किस प्लेटफॉर्म से रवाना होती है?" },
+            { num: 526, en: "Good afternoon. I have a room reservation under the name Guddi Mehta.", hi: "शुभ दोपहर। मेरे पास गुड्डी मेहता के नाम से एक कमरे का आरक्षण है।" },
+            { num: 563, en: "Which documents are required for KYC verification?", hi: "केवाईसी सत्यापन के लिए कौन से दस्तावेज़ आवश्यक हैं?" }
+          ]
+        },
+        {
+          id: 7,
+          shortTitle: "Feelings, Opinions & Storytelling",
+          title: "100 Expressing Feelings, Opinions & Everyday Storytelling Sentences (English–Hindi)",
+          range: "Sentences 601 – 700",
+          description: "Natural English–Hindi expressions for sharing emotions, polite opinions, life stories, and real conversational fluency.",
+          links: {
+            amazon: "",
+            googlePlay: "https://play.google.com/store/search?q=100+Expressing+Feelings+Opinions+Guddi+Mehta&c=books",
+            pothi: "https://store.pothi.com/search/?q=Guddi+Mehta"
+          },
+          samples: [
+            { num: 602, en: "Hearing that just made my entire day!", hi: "यह सुनकर मेरा पूरा दिन बन गया!" },
+            { num: 651, en: "In my opinion, practical practice is much more effective than memorizing rules.", hi: "मेरी राय में, नियमों को रटने की तुलना में व्यावहारिक अभ्यास कहीं अधिक प्रभावी है।" },
+            { num: 697, en: "The best time to start learning was yesterday; the second best time is today.", hi: "सीखना शुरू करने का सबसे अच्छा समय कल था; दूसरा सबसे अच्छा समय आज है।" }
+          ]
+        }
+      ]
+    };
+
+    // State Management
+    let appConfig = JSON.parse(localStorage.getItem('guddi_series_store_config')) || JSON.parse(JSON.stringify(DEFAULT_STORE_CONFIG));
+    let activeSampleVol = 1;
+    let hideHindi = false;
+
+    const STORE_LABELS = {
+      amazon: { name: "Amazon Kindle", badge: "bg-amber-500 text-navy-900 hover:bg-amber-400" },
+      googlePlay: { name: "Google Play Books", badge: "bg-navy-900 text-white hover:bg-navy-800" },
+      pothi: { name: "Pothi.com (India)", badge: "bg-emerald-700 text-white hover:bg-emerald-600" },
+      appleBooks: { name: "Apple Books", badge: "bg-slate-800 text-white hover:bg-slate-700" },
+      barnesNoble: { name: "Barnes & Noble", badge: "bg-teal-800 text-white hover:bg-teal-700" },
+      kobo: { name: "Rakuten Kobo", badge: "bg-rose-700 text-white hover:bg-rose-600" }
+    };
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => toast.classList.add('hidden'), 3200);
+    }
+
+    // Render Master Edition Store Buttons
+    function renderMasterButtons() {
+      const container = document.getElementById('master-store-buttons');
+      container.innerHTML = '';
+      Object.entries(STORE_LABELS).forEach(([key, meta]) => {
+        const url = (appConfig.master.links[key] || '').trim();
+        const btn = document.createElement('a');
+        if (url) {
+          btn.href = url;
+          btn.target = '_blank';
+          btn.rel = 'noopener noreferrer';
+          btn.className = `px-3.5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-center transition shadow-sm flex items-center justify-center gap-1.5 ${meta.badge}`;
+          btn.innerHTML = `<span>${meta.name}</span><span class="text-[11px] opacity-80">↗</span>`;
+        } else {
+          btn.href = '#master-edition';
+          btn.className = 'px-3.5 py-2.5 rounded-xl font-semibold text-xs sm:text-sm text-center bg-slate-100 text-slate-400 border border-slate-200 cursor-pointer flex items-center justify-center gap-1';
+          btn.innerHTML = `<span>${meta.name}</span><span class="text-[10px]">(Soon)</span>`;
+          btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            showToast(`${meta.name} listing is currently in store review!`);
+          });
+        }
+        container.appendChild(btn);
+      });
+    }
+
+    // Render Sample Reader Tabs & Sentences
+    function renderSampleReader() {
+      const tabsContainer = document.getElementById('sample-tabs');
+      tabsContainer.innerHTML = '';
+      appConfig.volumes.forEach(vol => {
+        const isActive = vol.id === activeSampleVol;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = isActive
+          ? 'px-3.5 py-2 rounded-xl bg-amber-500 text-navy-900 font-bold text-xs sm:text-sm shadow-sm transition'
+          : 'px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs sm:text-sm transition';
+        btn.textContent = `Vol ${vol.id}: ${vol.shortTitle}`;
+        btn.addEventListener('click', () => {
+          activeSampleVol = vol.id;
+          renderSampleReader();
+        });
+        tabsContainer.appendChild(btn);
+      });
+
+      const currentVol = appConfig.volumes.find(v => v.id === activeSampleVol) || appConfig.volumes[0];
+      document.getElementById('sample-vol-badge').textContent = `Volume ${currentVol.id} • ${currentVol.range}`;
+      document.getElementById('sample-vol-title').textContent = currentVol.title;
+
+      const list = document.getElementById('sample-sentences-list');
+      list.innerHTML = currentVol.samples.map(item => `
+        <div class="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/90 shadow-xs">
+          <p class="text-base sm:text-lg font-bold text-navy-900 leading-snug">
+            <span class="text-amber-600 mr-1">${item.num}.</span> ${item.en}
+          </p>
+          <p class="font-hindi text-sm sm:text-base text-slate-600 mt-2 leading-relaxed transition duration-200 ${hideHindi ? 'blur-sm select-none opacity-40' : ''}">
+            ${item.hi}
+          </p>
+        </div>
+      `).join('');
+    }
+
+    // Render Individual Volumes Grid
+    function renderVolumesGrid() {
+      const grid = document.getElementById('volumes-grid');
+      grid.innerHTML = appConfig.volumes.map(vol => {
+        const storeKeys = ['amazon', 'googlePlay', 'pothi'];
+        const buttonsHtml = storeKeys.map(key => {
+          const url = (vol.links[key] || '').trim();
+          const label = key === 'amazon' ? 'Amazon' : key === 'googlePlay' ? 'Google Play' : 'Pothi.com';
+          if (url) {
+            return `<a href="${url}" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-xl bg-navy-900 hover:bg-amber-500 hover:text-navy-900 text-white font-semibold text-xs text-center transition">${label} ↗</a>`;
+          }
+          return `<button type="button" onclick="showToast('Volume ${vol.id} on ${label} is coming soon!')" class="px-3 py-2 rounded-xl bg-slate-100 text-slate-400 border border-slate-200 font-medium text-xs text-center">${label} (Soon)</button>`;
+        }).join('');
+
+        return `
+          <article class="bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-md transition p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-navy-900 text-amber-400 text-xs font-bold">Volume ${vol.id}</span>
+                <span class="text-sm font-extrabold text-navy-900">₹79 <span class="text-xs font-medium text-slate-500">/ $2.99</span></span>
+              </div>
+              <div class="text-xs font-semibold text-amber-700 mb-1">${vol.range}</div>
+              <h3 class="text-lg font-extrabold text-navy-900 leading-snug">${vol.title}</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-2.5 leading-relaxed">${vol.description}</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-100">
+              <div class="grid grid-cols-3 gap-2">
+                ${buttonsHtml}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Build Author Link Configuration Form
+    function renderConfigForm() {
+      const container = document.getElementById('config-form-container');
+      let html = `
+        <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-4">
+          <h4 class="font-bold text-navy-900 text-sm mb-3">Flagship: 700 Daily Spoken English Sentences (Complete 7-in-1 Edition)</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            ${Object.entries(STORE_LABELS).map(([key, meta]) => `
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">${meta.name} URL</label>
+                <input type="url" data-scope="master" data-store="${key}" value="${appConfig.master.links[key] || ''}" placeholder="https://..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:border-amber-500" />
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+
+      appConfig.volumes.forEach((vol, idx) => {
+        html += `
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+            <h4 class="font-bold text-navy-900 text-sm mb-3">Volume ${vol.id}: ${vol.shortTitle}</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              ${['amazon', 'googlePlay', 'pothi'].map(key => `
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">${STORE_LABELS[key].name} URL</label>
+                  <input type="url" data-scope="vol" data-index="${idx}" data-store="${key}" value="${vol.links[key] || ''}" placeholder="https://..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:border-amber-500" />
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+    }
+
+    function syncFormToConfig() {
+      document.querySelectorAll('#config-form-container input').forEach(input => {
+        const scope = input.dataset.scope;
+        const store = input.dataset.store;
+        if (scope === 'master') {
+          appConfig.master.links[store] = input.value.trim();
+        } else {
+          const idx = parseInt(input.dataset.index, 10);
+          appConfig.volumes[idx].links[store] = input.value.trim();
+        }
+      });
+      localStorage.setItem('guddi_series_store_config', JSON.stringify(appConfig));
+    }
+
+    // Export standalone HTML with updated links baked in for GitHub Pages
+    function downloadUpdatedHtml() {
+      syncFormToConfig();
+      const docClone = document.documentElement.cloneNode(true);
+      docClone.querySelector('#config-modal').classList.add('hidden');
+      docClone.querySelector('#toast').classList.add('hidden');
+      const scriptEl = docClone.querySelector('#series-data-script');
+      scriptEl.textContent = scriptEl.textContent.replace(
+        /const DEFAULT_STORE_CONFIG = \{[\s\S]*?\n    \};/,
+        `const DEFAULT_STORE_CONFIG = ${JSON.stringify(appConfig, null, 6)};`
+      );
+      const blob = new Blob(['<!DOCTYPE html>\n' + docClone.outerHTML], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'index.html';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Updated index.html downloaded! Ready for GitHub Pages.');
+    }
+
+    // Event Listeners
+    document.getElementById('toggle-hindi-btn').addEventListener('click', () => {
+      hideHindi = !hideHindi;
+      document.getElementById('toggle-hindi-icon').textContent = hideHindi ? '🙈' : '👁️';
+      document.getElementById('toggle-hindi-label').textContent = hideHindi ? 'Show Hindi Translations' : 'Hide Hindi (Self-Test Mode)';
+      renderSampleReader();
+    });
+
+    document.getElementById('open-config-btn').addEventListener('click', () => {
+      renderConfigForm();
+      document.getElementById('config-modal').classList.remove('hidden');
+    });
+
+    document.getElementById('close-config-btn').addEventListener('click', () => {
+      document.getElementById('config-modal').classList.add('hidden');
+    });
+
+    document.getElementById('save-preview-btn').addEventListener('click', () => {
+      syncFormToConfig();
+      renderMasterButtons();
+      renderVolumesGrid();
+      document.getElementById('config-modal').classList.add('hidden');
+      showToast('Store links saved and preview updated!');
+    });
+
+    document.getElementById('reset-links-btn').addEventListener('click', () => {
+      localStorage.removeItem('guddi_series_store_config');
+      appConfig = JSON.parse(JSON.stringify(DEFAULT_STORE_CONFIG));
+      renderConfigForm();
+      renderMasterButtons();
+      renderVolumesGrid();
+      showToast('Default links restored.');
+    });
+
+    document.getElementById('download-html-btn').addEventListener('click', downloadUpdatedHtml);
+
+    // Initialize Page
+    renderMasterButtons();
+    renderSampleReader();
+    renderVolumesGrid();
+  </script>
+</body>
+</html>
